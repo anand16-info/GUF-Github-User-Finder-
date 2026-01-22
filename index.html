@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub User Finder</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- css file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- theme toggle -->
+    <div class="theme-toggle" id="themeToggle">
+      LIGHT
+    </div>
+
+    <!-- title and logo -->
+    <div class="title-section">
+      <div class="logo-box">
+        <img src="logo.png" alt="logo">
+      </div>
+      <h1>GitHub User Finder</h1>
+    </div>
+
+    <!-- search input -->
+    <input type="text" id="username" placeholder="Enter GitHub username">
+    <br><br>
+    <button onclick="getUser()">Search</button>
+
+    <!-- result -->
+    <div id="profile"></div>
+
+  </div>
+
+  <!-- js file -->
+  <script src="script.js"></script>
+</body>
+</html>

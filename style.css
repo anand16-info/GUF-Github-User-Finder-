@@ -1,0 +1,117 @@
+/* color variables */
+:root {
+  --background: #0d1117;
+  --card: #161b22;
+  --logoBg: #141d2f;
+  --textColor: #ffffff;
+  --buttonColor: #238636;
+  --linkColor: #58a6ff;
+  --borderColor: #0079ff;
+}
+
+/* light mode */
+body.light {
+  --background: #f6f8ff;
+  --card: #ffffff;
+  --logoBg: #f0f3ff;
+  --textColor: #2b3442;
+  --buttonColor: #2ea44f;
+  --linkColor: #0079ff;
+  --borderColor: #0079ff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--textColor);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* main box */
+.container {
+  width: 350px;
+  text-align: center;
+}
+
+/* theme button */
+.theme-toggle {
+  text-align: right;
+  font-size: 12px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+/* title section */
+.title-section {
+  margin-bottom: 15px;
+}
+
+/* logo box */
+.logo-box {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 10px;
+  background-color: var(--logoBg);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--borderColor);
+  box-shadow: 0 0 10px rgba(0, 121, 255, 0.5);
+  transition: 0.3s;
+}
+
+.logo-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 16px rgba(0, 121, 255, 0.9);
+}
+
+.logo-box img {
+  width: 70%;
+}
+
+/* input */
+input {
+  width: 80%;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+/* button */
+button {
+  padding: 8px 15px;
+  background-color: var(--buttonColor);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* profile card */
+#profile {
+  margin-top: 20px;
+  background-color: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* repo list */
+ul {
+  padding-left: 15px;
+  text-align: left;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* links */
+a {
+  color: var(--linkColor);
+  text-decoration: none;
+}
