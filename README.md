@@ -89,7 +89,9 @@ That’s it.
 
 ## 📸 Screenshots
 
-You can add screenshots here after deployment or local testing.
+
+<img width="1920" height="1080" alt="Screenshot (340)" src="https://github.com/user-attachments/assets/bac6a52d-76f0-484e-a662-bb41c8fcd465" />
+<img width="1920" height="1080" alt="Screenshot (339)" src="https://github.com/user-attachments/assets/76d2dd69-e525-45d2-8f5f-ebe0031febdd" />
 
 ---
 
